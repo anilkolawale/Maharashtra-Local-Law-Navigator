@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharashtra Local Law Navigator</title>
+    <meta name="description" content="Decoupled Clean Architecture AI-powered legal navigator for Maharashtra municipal regulations and guidelines.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation Settings -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fa-solid fa-scale-balanced logo-icon"></i>
+                <h2>Settings</h2>
+            </div>
+            
+            <div class="setting-group">
+                <label for="lang-select"><i class="fa-solid fa-language"></i> Preferred Language</label>
+                <select id="lang-select">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi (हिंदी)</option>
+                    <option value="mr">Marathi (मराठी)</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label for="jurisdiction-select"><i class="fa-solid fa-location-dot"></i> District/Jurisdiction</label>
+                <select id="jurisdiction-select">
+                    <option value="All">All Maharashtra</option>
+                    <option value="Ahmednagar">Ahmednagar District</option>
+                    <option value="Akola">Akola District</option>
+                    <option value="Amravati">Amravati District</option>
+                    <option value="Beed">Beed District</option>
+                    <option value="Bhandara">Bhandara District</option>
+                    <option value="Buldhana">Buldhana District</option>
+                    <option value="Chandrapur">Chandrapur District</option>
+                    <option value="Chhatrapati Sambhajinagar">Chhatrapati Sambhajinagar</option>
+                    <option value="Dharashiv">Dharashiv District</option>
+                    <option value="Dhule">Dhule District</option>
+                    <option value="Gadchiroli">Gadchiroli District</option>
+                    <option value="Gondia">Gondia District</option>
+                    <option value="Hingoli">Hingoli District</option>
+                    <option value="Jalgaon">Jalgaon District</option>
+                    <option value="Jalna">Jalna District</option>
+                    <option value="Kolhapur">Kolhapur District</option>
+                    <option value="Latur">Latur District</option>
+                    <option value="Mumbai City">Mumbai City District</option>
+                    <option value="Mumbai Suburban">Mumbai Suburban District</option>
+                    <option value="Nagpur">Nagpur District</option>
+                    <option value="Nanded">Nanded District</option>
+                    <option value="Nandurbar">Nandurbar District</option>
+                    <option value="Nashik">Nashik District</option>
+                    <option value="Palghar">Palghar District</option>
+                    <option value="Parbhani">Parbhani District</option>
+                    <option value="Pune">Pune District</option>
+                    <option value="Raigad">Raigad District</option>
+                    <option value="Ratnagiri">Ratnagiri District</option>
+                    <option value="Sangli">Sangli District</option>
+                    <option value="Satara">Satara District</option>
+                    <option value="Sindhudurg">Sindhudurg District</option>
+                    <option value="Solapur">Solapur District</option>
+                    <option value="Thane">Thane District</option>
+                    <option value="Wardha">Wardha District</option>
+                    <option value="Washim">Washim District</option>
+                    <option value="Yavatmal">Yavatmal District</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label for="k-slider"><i class="fa-solid fa-list-ol"></i> Source Count (k): <span id="k-val">4</span></label>
+                <input type="range" id="k-slider" min="1" max="10" value="4">
+            </div>
+            
+            <div class="sidebar-footer">
+                <p>Clean Architecture</p>
+                <p>FastAPI + SQLite + FAISS</p>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            <!-- App Header -->
+            <header class="app-header">
+                <h1 class="main-header">⚖️ Maharashtra Local Law Navigator</h1>
+                <p class="main-subtitle">Instant local legal guidelines, penalties, acts, and authorities across districts</p>
+            </header>
+
+            <!-- Navigation Tabs -->
+            <nav class="tab-bar">
+                <button class="tab-btn active" data-tab="tab-query"><i class="fa-solid fa-magnifying-glass"></i> Ask a Question</button>
+                <button class="tab-btn" data-tab="tab-browse"><i class="fa-solid fa-book-bookmark"></i> Browse Laws</button>
+                <button class="tab-btn" data-tab="tab-admin"><i class="fa-solid fa-gears"></i> Admin Center</button>
+            </nav>
+
+            <!-- Tab Contents -->
+            <div class="tab-content-container">
+                
+                <!-- Tab 1: Ask a Question -->
+                <section id="tab-query" class="tab-panel active">
+                    <div class="card panel-card">
+                        <h3>🗣️ Query the AI Legal Assistant</h3>
+                        <p class="panel-desc">Type your question below or use the microphone to record a voice query.</p>
+
+                        <div class="query-input-wrapper">
+                            <textarea id="query-textarea" placeholder="e.g. What is the penalty for seat belt rules or drunk driving in Maharashtra?"></textarea>
+                        </div>
+
+                        <div class="query-actions">
+                            <button id="btn-search" class="btn btn-primary"><i class="fa-solid fa-magnifying-glass"></i> Search by Text</button>
+                            
+                            <div class="voice-search-container">
+                                <button id="btn-record" class="btn btn-record-idle"><i class="fa-solid fa-microphone"></i> Speak Question</button>
+                                <div id="record-pulse" class="record-pulse hidden"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Search Loading Spinner -->
+                        <div id="query-spinner" class="spinner-container hidden">
+                            <div class="loading-ring"><div></div><div></div><div></div><div></div></div>
+                            <p>Analyzing regulations and generating answer...</p>
+                        </div>
+
+                        <!-- Speech Results Info -->
+                        <div id="speech-recognition-info" class="speech-info-box hidden">
+                            <p class="speech-status"><i class="fa-solid fa-circle-check"></i> Speech Recognized Successfully</p>
+                            <p id="speech-transcript-text" class="speech-text"></p>
+                        </div>
+
+                        <!-- Results Presentation -->
+                        <div id="query-results-container" class="results-container hidden">
+                            <hr class="section-divider">
+                            <div class="legal-analysis-section">
+                                <h3>📋 Legal Analysis</h3>
+                                <div id="analysis-answer" class="analysis-answer"></div>
+                            </div>
+
+                            <div class="retrieved-documents-section">
+                                <h3>📂 Retrieved Source Documents</h3>
+                                <div id="source-documents-list" class="source-list"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: Browse Laws -->
+                <section id="tab-browse" class="tab-panel">
+                    <div class="card panel-card">
+                        <h3>📚 Browse Law Database</h3>
+                        <p class="panel-desc">Browse digitized municipal records directly resolved from the SQL Database repository.</p>
+
+                        <div class="browse-filters">
+                            <div class="filter-item">
+                                <label for="browse-cat">Category</label>
+                                <select id="browse-cat">
+                                    <option value="All Categories">All Categories</option>
+                                    <!-- Dynamic categories populated via JS -->
+                                </select>
+                            </div>
+
+                            <div class="filter-item">
+                                <label for="browse-jur">Jurisdiction</label>
+                                <select id="browse-jur">
+                                    <option value="All Jurisdictions">All Jurisdictions</option>
+                                    <!-- Dynamic jurisdictions populated via JS -->
+                                </select>
+                            </div>
+
+                            <div class="filter-item search-filter">
+                                <label for="browse-search">Keyword Search</label>
+                                <div class="search-input-box">
+                                    <input type="text" id="browse-search" placeholder="Search title, description, acts...">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="browse-count-label" class="results-count">Loading records...</div>
+                        
+                        <div id="browse-spinner" class="spinner-container">
+                            <div class="loading-ring"><div></div><div></div><div></div><div></div></div>
+                        </div>
+
+                        <div id="browse-records-list" class="source-list"></div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: Admin Center -->
+                <section id="tab-admin" class="tab-panel">
+                    <!-- Admin Login Section -->
+                    <div id="admin-login-card" class="card panel-card" style="max-width: 450px; margin: 40px auto; text-align: center;">
+                        <h3>🔒 Admin Authentication Required</h3>
+                        <p class="panel-desc" style="margin-bottom: 20px;">Please enter the administrator secret token to access diagnostic tools and CRUD record management.</p>
+                        
+                        <div class="form-group" style="text-align: left;">
+                            <label for="admin-token-input"><i class="fa-solid fa-key"></i> Passkey Token</label>
+                            <input type="password" id="admin-token-input" placeholder="e.g. admin123" required>
+                        </div>
+                        
+                        <button id="btn-admin-login" class="btn btn-primary" style="width: 100%; margin-top: 15px;">
+                            <i class="fa-solid fa-lock-open"></i> Log In
+                        </button>
+                    </div>
+
+                    <!-- Authenticated Content -->
+                    <div id="admin-content-wrapper" class="hidden">
+                        <div class="card panel-card">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid var(--border-glass); padding-bottom: 15px;">
+                                <h3>⚙️ Administrator Control Center</h3>
+                                <button id="btn-admin-logout" class="btn btn-secondary btn-sm"><i class="fa-solid fa-right-from-bracket"></i> Log Out</button>
+                            </div>
+
+                            <div class="diagnostics-grid">
+                                <div class="diag-card card">
+                                    <h4><i class="fa-solid fa-lock"></i> Decoupled Adapters</h4>
+                                    <div class="diag-status-list">
+                                        <div class="status-item">
+                                            <span class="status-label">LLM Client (Gemini API)</span>
+                                            <span id="status-gemini" class="badge">Checking...</span>
+                                        </div>
+                                        <div class="status-item">
+                                            <span class="status-label">SQLite Relational Database</span>
+                                            <span id="status-sqlite" class="badge">Checking...</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="diag-card card">
+                                    <h4><i class="fa-solid fa-folder-tree"></i> Vector Cache Store</h4>
+                                    <div class="diag-status-list">
+                                        <div class="status-item">
+                                            <span class="status-label">FAISS Embedding Index</span>
+                                            <span id="status-faiss" class="badge">Checking...</span>
+                                        </div>
+                                        <div class="status-item">
+                                            <span class="status-label">Loaded Records Count</span>
+                                            <span id="status-records" class="badge">Checking...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <hr class="section-divider">
+
+                            <div class="rebuild-section">
+                                <h4>🔄 Database Rebuild Management</h4>
+                                <p>Rebuilding maps the raw JSON data back into domain LawRecord entities, initializes SQLite schema, seeds records, and updates FAISS vector indexes. Run this after updating dataset files.</p>
+                                
+                                <button id="btn-rebuild" class="btn btn-warning"><i class="fa-solid fa-rotate"></i> Force Rebuild Search Index</button>
+                                
+                                <div id="rebuild-spinner" class="spinner-container hidden">
+                                    <div class="loading-ring"><div></div><div></div><div></div><div></div></div>
+                                    <p>Running schema migrations and generating vector embeddings...</p>
+                                </div>
+                            </div>
+
+                            <hr class="section-divider">
+
+                            <div class="crud-management-section">
+                                <h4>⚙️ Law & Regulations CRUD Manager</h4>
+                                <p class="panel-desc">Directly manage digital records in the SQLite relational database. Updating records automatically rebuilds the vector index.</p>
+                                
+                                <div class="crud-grid">
+                                    <!-- Left Form Panel -->
+                                    <div class="crud-form-card card">
+                                        <h4 id="crud-form-title"><i class="fa-solid fa-file-signature"></i> Add New Record</h4>
+                                        <form id="crud-law-form" onsubmit="event.preventDefault();">
+                                            <input type="hidden" id="crud-record-id" value="">
+                                            
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="crud-title">Title</label>
+                                                    <input type="text" id="crud-title" placeholder="e.g. Speed Limit on Highways" required>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="crud-category">Category</label>
+                                                    <input type="text" id="crud-category" placeholder="e.g. Traffic Safety" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="crud-jurisdiction">Jurisdiction</label>
+                                                    <select id="crud-jurisdiction" required>
+                                                        <option value="Maharashtra">Maharashtra State</option>
+                                                        <option value="Pune">Pune District</option>
+                                                        <option value="Mumbai City">Mumbai City</option>
+                                                        <option value="Thane">Thane District</option>
+                                                        <option value="Nagpur">Nagpur District</option>
+                                                        <option value="Nashik">Nashik District</option>
+                                                        <option value="India">India (National)</option>
+                                                    </select>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="crud-act">Applicable Act</label>
+                                                    <input type="text" id="crud-act" placeholder="e.g. Motor Vehicles Act 1988" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="crud-authority">Enforcing Authority</label>
+                                                    <input type="text" id="crud-authority" placeholder="e.g. RTO Maharashtra" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label for="crud-description">Regulation Description</label>
+                                                <textarea id="crud-description" placeholder="Provide full details of the regulation..." required></textarea>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label for="crud-penalty">Penalty / Consequences</label>
+                                                <textarea id="crud-penalty" placeholder="e.g. Rs. 2000 fine and license suspension" required></textarea>
+                                            </div>
+
+                                            <div class="form-actions">
+                                                <button type="submit" id="btn-crud-submit" class="btn btn-primary"><i class="fa-solid fa-floppy-disk"></i> Save Record</button>
+                                                <button type="button" id="btn-crud-cancel" class="btn btn-record-idle hidden"><i class="fa-solid fa-ban"></i> Cancel Edit</button>
+                                            </div>
+                                        </form>
+                                    </div>
+
+                                    <!-- Right Records Table Panel -->
+                                    <div class="crud-list-card card">
+                                        <h4><i class="fa-solid fa-database"></i> Database Records Table</h4>
+                                        
+                                        <div class="crud-search-wrapper">
+                                            <input type="text" id="crud-list-search" placeholder="Type to filter titles...">
+                                        </div>
+                                        
+                                        <div class="crud-table-wrapper">
+                                            <table class="crud-table">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Title</th>
+                                                        <th>Category</th>
+                                                        <th>Jurisdiction</th>
+                                                        <th>Actions</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="crud-table-body">
+                                                    <!-- Populated via JS -->
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <!-- Footer -->
+            <footer class="app-footer-bar">
+                <p>Disclaimer: This Maharashtra Local Law Navigator application uses AI models to access legal context. It is designed for educational lookup purposes only and does not constitute formal legal counsel.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="js/app.js"></script>
+</body>
+</html>

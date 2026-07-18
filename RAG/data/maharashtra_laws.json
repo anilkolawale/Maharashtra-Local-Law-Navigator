@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Traffic Law",
+    "title": "Helmet Compulsory for Two-Wheeler Riders",
+    "description": "As per the Motor Vehicles Act 1988, Section 129, wearing a helmet is mandatory for all two-wheeler riders and pillion riders in Pune. The Pune Traffic Police strictly enforce this rule. ISI-marked helmets are required. Riding without a helmet attracts a fine. Repeated offenses may lead to license suspension.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 129",
+    "penalty": "Rs. 1000 fine for first offense, Rs. 2000 for repeat offense, 3-month license suspension possible",
+    "authority": "Pune Traffic Police, RTO Pune",
+    "jurisdiction": "Pune City and Pimpri-Chinchwad"
+  },
+  {
+    "id": 2,
+    "category": "Traffic Law",
+    "title": "Drunk Driving Penalties in Pune",
+    "description": "Driving under the influence of alcohol or drugs is a serious offense in Pune under Section 185 of the Motor Vehicles Act. Blood alcohol content above 30mg per 100ml of blood is considered drunk driving. Pune Police conducts regular nakabandi (checkpoints) especially on weekends and holidays. First-time offenders face imprisonment up to 6 months and/or fine up to Rs. 10,000. Repeat offenders face up to 2 years imprisonment and/or Rs. 15,000 fine.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 185",
+    "penalty": "First offense: Rs. 10,000 fine and/or 6 months imprisonment. Repeat offense: Rs. 15,000 fine and/or 2 years imprisonment",
+    "authority": "Pune City Police, Pune Traffic Police",
+    "jurisdiction": "Pune City and Pimpri-Chinchwad"
+  },
+  {
+    "id": 3,
+    "category": "Traffic Law",
+    "title": "Seat Belt Rules for Car Drivers and Passengers",
+    "description": "Under Section 194B of the Motor Vehicles (Amendment) Act 2019, wearing seat belts is mandatory for the driver and all passengers in a car in Pune. This includes rear-seat passengers. Failure to wear a seat belt attracts a fine. The Pune RTO and Traffic Police actively issue challans for this violation.",
+    "applicable_act": "Motor Vehicles (Amendment) Act 2019, Section 194B",
+    "penalty": "Rs. 1000 fine per person not wearing seat belt",
+    "authority": "Pune Traffic Police, RTO Pune",
+    "jurisdiction": "Pune City and Pimpri-Chinchwad"
+  },
+  {
+    "id": 4,
+    "category": "Traffic Law",
+    "title": "Overspeeding Penalties",
+    "description": "Speed limits in Pune city are generally 40-50 km/h on city roads and 80 km/h on expressways. The Pune-Mumbai Expressway has a speed limit of 80 km/h for cars and 60 km/h for heavy vehicles. Overspeeding is detected through speed cameras and radar guns. Under Section 183 of the Motor Vehicles Act, overspeeding attracts fines ranging from Rs. 1000 to Rs. 2000 for light motor vehicles.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 183",
+    "penalty": "Rs. 1000-2000 for light motor vehicles, Rs. 2000-4000 for medium/heavy vehicles",
+    "authority": "Pune Traffic Police",
+    "jurisdiction": "Pune City, Pune-Mumbai Expressway"
+  },
+  {
+    "id": 5,
+    "category": "Traffic Law",
+    "title": "Driving Without License",
+    "description": "Driving any motor vehicle without a valid driving license in Pune is an offense under Section 181 of the Motor Vehicles Act. This includes driving with an expired license. The minimum age for driving a motorcycle without gear (up to 50cc) is 16 years, for motorcycle with gear is 18 years, and for cars is 18 years. Commercial vehicle license requires minimum age of 20 years.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 181",
+    "penalty": "Rs. 5000 fine and/or up to 3 months imprisonment",
+    "authority": "RTO Pune, Pune Traffic Police",
+    "jurisdiction": "Maharashtra"
+  },
+  {
+    "id": 6,
+    "category": "Traffic Law",
+    "title": "Using Mobile Phone While Driving",
+    "description": "Using a mobile phone while driving is prohibited in Pune under Section 184 of the Motor Vehicles Act. This includes talking on phone, texting, or using any handheld device. Using hands-free devices is permitted but not recommended. Pune Traffic Police uses CCTV cameras to detect violations. The rule applies to both two-wheelers and four-wheelers.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 184",
+    "penalty": "Rs. 1000-5000 fine, possible license disqualification for 3 months",
+    "authority": "Pune Traffic Police",
+    "jurisdiction": "Pune City"
+  },
+  {
+    "id": 7,
+    "category": "Traffic Law",
+    "title": "Parking Violations in Pune",
+    "description": "Illegal parking is a major issue in Pune. Parking in no-parking zones, on footpaths, near bus stops, junctions, or fire hydrants is prohibited. The Pune Municipal Corporation (PMC) and Traffic Police conduct regular towing drives. Vehicles parked illegally can be towed and owners must pay towing charges plus the fine to retrieve their vehicle. PMC has designated pay-and-park zones across the city.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 177; PMC Parking Policy",
+    "penalty": "Rs. 500-1500 fine plus towing charges of Rs. 1000-3000",
+    "authority": "Pune Traffic Police, PMC",
+    "jurisdiction": "Pune City"
+  },
+  {
+    "id": 8,
+    "category": "Traffic Law",
+    "title": "Red Light and Signal Jumping",
+    "description": "Jumping a red traffic signal in Pune is an offense under Section 177 of the Motor Vehicles Act. Pune has automated red-light violation detection cameras at major junctions including University Road, Swargate, Deccan, and Hinjewadi. E-challans are automatically generated and sent to the vehicle owner. The fine amount was increased significantly under the 2019 amendment.",
+    "applicable_act": "Motor Vehicles (Amendment) Act 2019, Section 177",
+    "penalty": "Rs. 1000 for first offense, Rs. 2000 for subsequent offenses",
+    "authority": "Pune Traffic Police",
+    "jurisdiction": "Pune City"
+  },
+  {
+    "id": 9,
+    "category": "Property Law",
+    "title": "Property Registration in Pune",
+    "description": "All property transactions including sale, gift, mortgage, lease (over 1 year), and exchange must be registered with the Sub-Registrar office in Pune under the Registration Act 1908. The stamp duty in Maharashtra is 5% of the property value for males and 4% for females (1% concession for women buyers). Registration charges are 1% of the property value capped at Rs. 30,000. Documents required include sale agreement, title documents, property card (7/12 extract for land), NOC from society, and ID proofs.",
+    "applicable_act": "Registration Act 1908, Indian Stamp Act 1899, Maharashtra Stamp Act",
+    "penalty": "Unregistered documents cannot be used as evidence in court. Late registration attracts penalty of up to 10 times the stamp duty.",
+    "authority": "Sub-Registrar Office Pune, Inspector General of Registration Maharashtra",
+    "jurisdiction": "Pune District"
+  },
+  {
+    "id": 10,
+    "category": "Property Law",
+    "title": "RERA Registration for Real Estate Projects in Pune",
+    "description": "Under the Real Estate (Regulation and Development) Act 2016 (RERA), all real estate projects in Pune with more than 8 units or plot area exceeding 500 sq. meters must be registered with MahaRERA before advertising or selling. Builders must upload project details, layout plans, approvals, and completion timelines on the MahaRERA website. Buyers should always verify the RERA registration number before purchasing. MahaRERA Pune has an online complaint portal for homebuyers. Builders cannot demand more than 10% of the property cost as advance before signing the agreement for sale.",
+    "applicable_act": "Real Estate (Regulation and Development) Act 2016 (RERA)",
+    "penalty": "Builder: Up to 5% of project cost as penalty. Imprisonment up to 3 years for non-registration.",
+    "authority": "MahaRERA (Maharashtra Real Estate Regulatory Authority)",
+    "jurisdiction": "Maharashtra"
+  },
+  {
+    "id": 11,
+    "category": "Property Law",
+    "title": "Property Tax Payment to PMC",
+    "description": "All property owners in Pune Municipal Corporation limits must pay annual property tax to PMC. The tax is calculated based on the carpet area, type of construction, age of building, usage (residential/commercial), and location. PMC offers an early payment discount of 5% if tax is paid before June 30th. Property tax can be paid online through the PMC website. Non-payment leads to penalty of 2% per month and PMC can attach the property for recovery.",
+    "applicable_act": "Maharashtra Municipal Corporation Act 1949, PMC Property Tax Rules",
+    "penalty": "2% monthly penalty on outstanding amount. Property attachment and auction for persistent defaulters.",
+    "authority": "Pune Municipal Corporation (PMC)",
+    "jurisdiction": "PMC Limits, Pune"
+  },
+  {
+    "id": 12,
+    "category": "Property Law",
+    "title": "Flat Owner Rights in Housing Society",
+    "description": "Under the Maharashtra Ownership Flats Act (MOFA) 1963 and Maharashtra Cooperative Societies Act 1960, flat owners in Pune have specific rights. The builder must hand over the society to flat owners within 4 months of selling 60% of flats. Each member has one vote regardless of flat size. Society meetings require 14 days notice. Annual General Meeting (AGM) must be held every year. Society accounts must be audited annually. Managing committee elections must be held every 5 years. Members can inspect society records.",
+    "applicable_act": "Maharashtra Ownership Flats Act 1963, Maharashtra Cooperative Societies Act 1960",
+    "penalty": "Builder penalty for non-conveyance: Fine and imprisonment under MOFA",
+    "authority": "District Deputy Registrar of Cooperative Societies, Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 13,
+    "category": "Tenant and Rent Law",
+    "title": "Rent Agreement Registration in Pune",
+    "description": "In Maharashtra, it is mandatory to register all rent agreements with a tenure of 12 months or more under the Registration Act 1908. Even leave and license agreements for 11 months should be registered. The Maharashtra Rent Control Act 1999 governs landlord-tenant relationships. An unregistered agreement cannot be presented as evidence in court. Stamp duty for leave and license is 0.25% of the total rent for the period. Registration is done at the local Sub-Registrar office or online through the IGR Maharashtra portal.",
+    "applicable_act": "Registration Act 1908, Maharashtra Rent Control Act 1999",
+    "penalty": "Unregistered agreements inadmissible in court",
+    "authority": "Sub-Registrar Office, Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 14,
+    "category": "Tenant and Rent Law",
+    "title": "Tenant Eviction Rules in Pune",
+    "description": "A landlord in Pune cannot evict a tenant without a valid reason under the Maharashtra Rent Control Act 1999. Valid grounds for eviction include non-payment of rent for 3 consecutive months, subletting without permission, causing nuisance, using premises for illegal purposes, and landlord's bona fide need for personal use. The landlord must give proper written notice. For month-to-month tenancy, 30 days notice is required. Eviction requires a court order; self-help eviction (changing locks, cutting utilities) is illegal.",
+    "applicable_act": "Maharashtra Rent Control Act 1999, Transfer of Property Act 1882",
+    "penalty": "Illegal eviction: Tenant can file criminal complaint and civil suit for damages",
+    "authority": "Small Causes Court Pune, Rent Court",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 15,
+    "category": "Tenant and Rent Law",
+    "title": "Security Deposit Rules for Rental Properties",
+    "description": "In Pune, landlords typically collect a security deposit of 2-3 months rent for residential properties and 6-10 months for commercial properties. Under the Model Tenancy Act 2021, the security deposit should not exceed 2 months rent for residential properties. The deposit must be refunded within 1 month of vacating the property after deducting any legitimate damages. Landlords cannot make arbitrary deductions. Any dispute regarding security deposit can be taken to the Rent Court or Consumer Forum.",
+    "applicable_act": "Model Tenancy Act 2021, Maharashtra Rent Control Act 1999",
+    "penalty": "Non-refund of deposit: Tenant can approach Rent Court or Consumer Forum",
+    "authority": "Rent Court, District Consumer Forum Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 16,
+    "category": "Noise Pollution",
+    "title": "Noise Pollution Rules in Pune",
+    "description": "The Noise Pollution (Regulation and Control) Rules 2000 under the Environment Protection Act 1986 apply to Pune. Residential areas have a noise limit of 55 dB during the day (6 AM to 10 PM) and 45 dB at night (10 PM to 6 AM). Commercial areas allow 65 dB (day) and 55 dB (night). Industrial areas allow 75 dB (day) and 70 dB (night). Loudspeakers cannot be used between 10 PM and 6 AM. DJ music at weddings and events requires police permission. Pune Police regularly acts on noise complaints especially during festivals like Ganpati and Diwali.",
+    "applicable_act": "Environment Protection Act 1986, Noise Pollution Rules 2000",
+    "penalty": "Rs. 10,000 fine, imprisonment up to 5 years for repeat offenders, equipment seizure",
+    "authority": "Pune Police, Maharashtra Pollution Control Board (MPCB)",
+    "jurisdiction": "Pune City"
+  },
+  {
+    "id": 17,
+    "category": "Noise Pollution",
+    "title": "Construction Noise and Timing Rules",
+    "description": "Construction activities in residential areas of Pune are permitted only between 7 AM and 8 PM. Night construction is strictly prohibited in residential zones. Construction companies must use noise-reducing equipment and barriers. PMC can issue stop-work orders for violations. Residents can complain to PMC Ward Office or call the PMC helpline 1800-1030-222 for noise violations. High Court orders have specifically addressed construction noise in Pune's residential areas.",
+    "applicable_act": "Environment Protection Act 1986, PMC Building Rules",
+    "penalty": "Stop-work order, Rs. 10,000 fine, project delay penalties",
+    "authority": "PMC Building Permission Department, MPCB",
+    "jurisdiction": "PMC Limits"
+  },
+  {
+    "id": 18,
+    "category": "Environmental Law",
+    "title": "Plastic Ban in Pune and Maharashtra",
+    "description": "Maharashtra imposed a comprehensive plastic ban in June 2018 under the Maharashtra Plastic and Thermocol Products notification. Banned items include plastic bags of all thickness, disposable cups, plates, spoons, thermocol items, and single-use plastic packaging. Exceptions include plastic used for milk packaging (up to 50 microns), special packaging for medicines, and plastic used for export purposes. Cloth bags, paper bags, and biodegradable alternatives should be used. The ban is strictly enforced in Pune with regular raids on shops and vendors.",
+    "applicable_act": "Maharashtra Plastic Ban Notification 2018, Environment Protection Act 1986",
+    "penalty": "First offense: Rs. 5,000. Second offense: Rs. 10,000. Third offense: Rs. 25,000 and/or 3 months imprisonment",
+    "authority": "PMC, MPCB, Pune District Collector",
+    "jurisdiction": "Maharashtra"
+  },
+  {
+    "id": 19,
+    "category": "Environmental Law",
+    "title": "Tree Cutting Permission in Pune",
+    "description": "Cutting or felling any tree in Pune requires prior permission from the PMC Tree Authority under the Maharashtra (Urban Areas) Protection and Preservation of Trees Act 1975. Even on private land, trees cannot be cut without permission. The Tree Authority evaluates whether the tree can be transplanted instead. For every tree cut, the applicant must plant 3 new trees and maintain them for 3 years. Citizens can file objections against tree-cutting proposals. Pune is known for strong citizen activism regarding tree protection, especially during metro construction.",
+    "applicable_act": "Maharashtra (Urban Areas) Protection and Preservation of Trees Act 1975",
+    "penalty": "Rs. 1000-5000 fine and/or imprisonment up to 1 year for unauthorized tree cutting",
+    "authority": "PMC Tree Authority",
+    "jurisdiction": "PMC Limits"
+  },
+  {
+    "id": 20,
+    "category": "Environmental Law",
+    "title": "Water Pollution and River Protection in Pune",
+    "description": "The Mula-Mutha river flowing through Pune is protected under the Water (Prevention and Control of Pollution) Act 1974. Discharging untreated sewage, industrial effluents, or waste into the river is a criminal offense. PMC operates Sewage Treatment Plants (STPs) across the city. Industries must have Effluent Treatment Plants (ETPs). Immersion of Ganpati idols made of Plaster of Paris in rivers is discouraged; PMC provides artificial immersion tanks. Citizens can report water pollution to MPCB.",
+    "applicable_act": "Water (Prevention and Control of Pollution) Act 1974",
+    "penalty": "Rs. 10,000-1,00,000 fine and/or imprisonment up to 6 years",
+    "authority": "MPCB, PMC, National Green Tribunal (NGT)",
+    "jurisdiction": "Pune District"
+  },
+  {
+    "id": 21,
+    "category": "Business and Licensing",
+    "title": "Shop and Establishment License in Pune",
+    "description": "Every shop, restaurant, commercial establishment, and office in Pune must be registered under the Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act 2017. Registration must be done within 30 days of starting business. It can be done online through the Maharashtra government portal. The license must be displayed at the establishment. Working hours: maximum 9 hours per day and 48 hours per week. Overtime must be paid at double the normal rate. Shops in residential areas have specific operating hours.",
+    "applicable_act": "Maharashtra Shops and Establishments Act 2017",
+    "penalty": "Rs. 50,000 fine for operating without registration",
+    "authority": "Labour Commissioner, PMC License Department",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 22,
+    "category": "Business and Licensing",
+    "title": "Food License (FSSAI) for Restaurants and Food Business",
+    "description": "Any food business in Pune including restaurants, cafes, bakeries, cloud kitchens, tiffin services, street food stalls, and food delivery businesses must obtain an FSSAI license or registration. Small businesses with turnover below Rs. 12 lakhs need basic registration. Businesses with turnover between Rs. 12 lakhs and Rs. 20 crores need State License. Turnover above Rs. 20 crores requires Central License. The license must be displayed prominently. Food safety standards regarding hygiene, storage, and handling must be maintained.",
+    "applicable_act": "Food Safety and Standards Act 2006 (FSSAI)",
+    "penalty": "Rs. 5 lakhs fine and/or imprisonment up to 6 months for operating without license",
+    "authority": "FSSAI, FDA Maharashtra (Food and Drug Administration)",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 23,
+    "category": "Business and Licensing",
+    "title": "GST Registration for Businesses in Pune",
+    "description": "Businesses in Pune with annual turnover exceeding Rs. 40 lakhs (Rs. 20 lakhs for services) must register for Goods and Services Tax (GST). GST registration can be done online through the GST portal. The GSTIN must be displayed at the place of business. Monthly or quarterly returns must be filed. Input Tax Credit (ITC) can be claimed on business purchases. Pune has a dedicated GST Commissionerate. Non-compliance leads to penalties and interest charges.",
+    "applicable_act": "Central Goods and Services Tax Act 2017, Maharashtra GST Act 2017",
+    "penalty": "Rs. 10,000 or 10% of tax due (whichever is higher) for non-registration",
+    "authority": "GST Commissionerate Pune, CBIC",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 24,
+    "category": "Business and Licensing",
+    "title": "Liquor License Rules in Pune",
+    "description": "Selling alcohol in Pune requires a valid liquor license from the State Excise Department. Different licenses exist: FL-I (foreign liquor wholesale), FL-II (foreign liquor retail), FL-III (bar license), FL-IV (permit room/restaurant bar), CL (country liquor). A liquor shop cannot operate within 50 meters of educational institutions and religious places. Operating hours are typically 10:30 AM to 11:30 PM. Serving alcohol to persons under 25 years (legal drinking age in Maharashtra) is prohibited.",
+    "applicable_act": "Maharashtra Prohibition Act 1949, Bombay Foreign Liquor Rules 1953",
+    "penalty": "Fine up to Rs. 50,000 and/or imprisonment up to 5 years for selling without license",
+    "authority": "State Excise Department Maharashtra",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 25,
+    "category": "Construction and Building",
+    "title": "Building Permission and Construction Rules in Pune",
+    "description": "Any construction, addition, or alteration in Pune requires prior building permission from PMC. The application must include architectural plans, structural plans, NOC from fire department, and environmental clearance for large projects. The Development Control and Promotion Regulations (DCPR) 2017 govern building rules in Pune. Floor Space Index (FSI) limits apply based on the zone. Unauthorized construction can be demolished by PMC. Occupation Certificate (OC) is mandatory before occupying a building. Building permission can be applied online through PMC's Auto DCR system.",
+    "applicable_act": "Maharashtra Regional and Town Planning Act 1966, DCPR 2017, PMC Building Bylaws",
+    "penalty": "Demolition of unauthorized construction, fine up to Rs. 5 lakhs, criminal prosecution",
+    "authority": "PMC Building Permission Department",
+    "jurisdiction": "PMC Limits"
+  },
+  {
+    "id": 26,
+    "category": "Construction and Building",
+    "title": "Fire Safety NOC for Buildings in Pune",
+    "description": "All buildings above 15 meters height, commercial establishments, hospitals, hotels, malls, theatres, and educational institutions in Pune must obtain a Fire NOC from the Pune Fire Brigade. The building must have adequate fire exits, fire extinguishers, fire alarm systems, and sprinkler systems as per the National Building Code. Annual fire safety audits are mandatory for high-rise buildings. Fire drills must be conducted periodically. After the Surat fire tragedy, fire safety enforcement has been strictly enhanced.",
+    "applicable_act": "Maharashtra Fire Prevention and Life Safety Measures Act 2006, National Building Code 2016",
+    "penalty": "Closure of establishment, fine up to Rs. 5 lakhs, imprisonment up to 2 years",
+    "authority": "Pune Fire Brigade, PMC",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 27,
+    "category": "Consumer Protection",
+    "title": "Consumer Rights and Complaint Filing in Pune",
+    "description": "Consumers in Pune can file complaints against defective products, deficient services, unfair trade practices, and misleading advertisements under the Consumer Protection Act 2019. Complaints for amounts up to Rs. 1 crore are filed at the District Consumer Disputes Redressal Forum, Pune. Rs. 1-10 crores at the State Commission. Above Rs. 10 crores at the National Commission. Complaints can be filed online through the E-Daakhil portal. No court fee is required for claims up to Rs. 5 lakhs. Complaints must be filed within 2 years of the cause of action.",
+    "applicable_act": "Consumer Protection Act 2019",
+    "penalty": "Compensation, refund, replacement, punitive damages as ordered by the Forum",
+    "authority": "District Consumer Forum Pune, State Consumer Commission Maharashtra",
+    "jurisdiction": "Pune District"
+  },
+  {
+    "id": 28,
+    "category": "Consumer Protection",
+    "title": "MRP Overcharging Laws",
+    "description": "Selling any packaged product above its Maximum Retail Price (MRP) is illegal in India under the Legal Metrology Act 2009. This includes restaurants charging above MRP for packaged water bottles, soft drinks, and other packaged items. Service charge at restaurants is voluntary and not mandatory. The MRP printed on the package includes all taxes. Consumers in Pune can complain to the Legal Metrology Department or file a consumer complaint for overcharging.",
+    "applicable_act": "Legal Metrology Act 2009, Legal Metrology (Packaged Commodities) Rules 2011",
+    "penalty": "First offense: Fine up to Rs. 25,000. Second offense: Fine up to Rs. 50,000. Third offense: Rs. 1 lakh and/or imprisonment",
+    "authority": "Legal Metrology Department Pune, Consumer Forum",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 29,
+    "category": "Cyber Crime",
+    "title": "Cyber Crime Reporting in Pune",
+    "description": "Pune has a dedicated Cyber Crime Police Station for reporting online fraud, hacking, identity theft, online harassment, phishing, social media crimes, and financial fraud. Victims can file complaints online at cybercrime.gov.in or visit the Pune Cyber Crime Cell at Shivajinagar. Under the Information Technology Act 2000, cyber crimes carry strict penalties. For financial fraud, victims should immediately call the national cyber crime helpline 1930 to freeze fraudulent transactions. Online banking fraud should be reported within 3 days to limit liability.",
+    "applicable_act": "Information Technology Act 2000, Indian Penal Code (BNS 2023)",
+    "penalty": "Varies: Rs. 1 lakh to Rs. 5 crore fine and/or imprisonment up to life depending on offense",
+    "authority": "Pune Cyber Crime Cell, National Cyber Crime Reporting Portal",
+    "jurisdiction": "Pune / India"
+  },
+  {
+    "id": 30,
+    "category": "Cyber Crime",
+    "title": "Online Harassment and Cyberstalking Laws",
+    "description": "Online harassment, cyberstalking, trolling, revenge porn, and sending threatening messages are criminal offenses in India. Under Section 354D of IPC (now BNS), cyberstalking is punishable with up to 3 years imprisonment. Sending obscene material electronically under Section 67 of IT Act carries up to 5 years imprisonment. Publishing sexually explicit material without consent under Section 66E of IT Act is punishable with up to 3 years imprisonment. Victims in Pune can approach the Cyber Crime Cell or file an FIR at any police station.",
+    "applicable_act": "IT Act 2000 (Sections 66E, 67), BNS 2023 (Section 354D equivalent)",
+    "penalty": "Imprisonment up to 3-7 years and fine depending on severity",
+    "authority": "Pune Cyber Crime Cell, Local Police Station",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 31,
+    "category": "Family Law",
+    "title": "Marriage Registration in Pune",
+    "description": "Marriage registration is mandatory in Maharashtra under the Maharashtra Regulation of Marriage Bureaus and Registration of Marriages Act 1998. Both Hindu and Special (inter-faith) marriages can be registered. For Hindu marriages, registration is done under the Hindu Marriage Act 1955 at the local marriage registrar. For inter-faith or civil marriages, registration is under the Special Marriage Act 1954, requiring 30 days notice period. Documents required include age proof, address proof, marriage invitation card, photographs, and witness details. Registration can be initiated online through the Maharashtra government portal.",
+    "applicable_act": "Hindu Marriage Act 1955, Special Marriage Act 1954, Maharashtra Marriage Registration Act 1998",
+    "penalty": "Non-registration may cause legal complications in property, visa, and inheritance matters",
+    "authority": "Marriage Registrar, Sub-Registrar Office Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 32,
+    "category": "Family Law",
+    "title": "Divorce Laws and Procedure in Pune",
+    "description": "Divorce in Pune can be filed under the Hindu Marriage Act 1955 (for Hindus), Special Marriage Act 1954 (for civil marriages), or personal laws of the respective religion. Mutual consent divorce requires both parties to agree and can be granted in 6-18 months. Contested divorce can take 2-5 years. Grounds for contested divorce include cruelty, adultery, desertion (2 years), mental disorder, and conversion to another religion. The Family Court in Pune handles divorce cases. Maintenance (alimony) is decided based on the income and needs of both parties.",
+    "applicable_act": "Hindu Marriage Act 1955, Special Marriage Act 1954, Family Courts Act 1984",
+    "penalty": "Not applicable - civil proceedings",
+    "authority": "Family Court Pune, District Court",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 33,
+    "category": "Family Law",
+    "title": "Domestic Violence Protection in Pune",
+    "description": "The Protection of Women from Domestic Violence Act 2005 provides civil remedies to women facing physical, emotional, verbal, economic, or sexual abuse in domestic relationships. Women in Pune can approach the Protection Officer appointed by the District Magistrate, file a complaint at the nearest police station, or contact women helpline 181. The Magistrate can pass protection orders, residence orders, monetary relief, and custody orders. Men facing domestic violence can file complaints under Section 498A of IPC. Pune has several women protection cells and NGOs like Stree Aadhar Kendra.",
+    "applicable_act": "Protection of Women from Domestic Violence Act 2005, IPC Section 498A",
+    "penalty": "Breach of protection order: imprisonment up to 1 year and/or fine up to Rs. 20,000",
+    "authority": "Protection Officer, Magistrate Court Pune, Women Helpline 181",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 34,
+    "category": "Family Law",
+    "title": "Child Custody Laws",
+    "description": "In Pune, child custody disputes are handled by the Family Court. Under the Hindu Minority and Guardianship Act 1956, the father is the natural guardian of a Hindu minor, but courts prioritize the welfare of the child. Generally, children below 5 years are given to the mother. The Guardians and Wards Act 1890 applies to all religions. Courts consider factors like the child's age, gender, preference (if above 9 years), parents' financial condition, and moral character. Joint custody and visitation rights are commonly granted.",
+    "applicable_act": "Hindu Minority and Guardianship Act 1956, Guardians and Wards Act 1890",
+    "penalty": "Not applicable - civil proceedings",
+    "authority": "Family Court Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 35,
+    "category": "Criminal Law",
+    "title": "How to File an FIR in Pune",
+    "description": "A First Information Report (FIR) is a written document prepared by police when they receive information about a cognizable offense. In Pune, an FIR can be filed at any police station regardless of jurisdiction (Zero FIR concept). Police cannot refuse to register an FIR for a cognizable offense. If police refuse, a complaint can be made to the SP (Superintendent of Police) or a private complaint to the Magistrate under Section 156(3) of CrPC. FIR can also be filed online through the Maharashtra Police website for certain offenses. Every FIR must be given a copy to the complainant free of charge.",
+    "applicable_act": "Code of Criminal Procedure 1973 (now BNSS 2023), Section 154",
+    "penalty": "Police officer refusing FIR: Departmental action and possible prosecution",
+    "authority": "Pune City Police, Commissioner of Police Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 36,
+    "category": "Criminal Law",
+    "title": "Bail Laws and Procedure in Pune",
+    "description": "Bail in Pune is governed by the Bharatiya Nagarik Suraksha Sanhita (BNSS) 2023 (formerly CrPC). For bailable offenses, bail is a matter of right and police must grant it at the station. For non-bailable offenses, bail application is filed in Sessions Court or High Court. Anticipatory bail can be sought before arrest under Section 438 of CrPC (now BNSS equivalent). Pune Sessions Court and Bombay High Court (Pune bench) handle bail applications. Factors considered include severity of offense, flight risk, likelihood of tampering with evidence, and past criminal record.",
+    "applicable_act": "BNSS 2023 (formerly CrPC 1973)",
+    "penalty": "Not applicable - procedural right",
+    "authority": "Sessions Court Pune, Bombay High Court (Pune Bench)",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 37,
+    "category": "Criminal Law",
+    "title": "Cheque Bounce Laws",
+    "description": "Dishonor of cheque (cheque bounce) is a criminal offense under Section 138 of the Negotiable Instruments Act 1881. If a cheque bounces due to insufficient funds, the payee must send a written demand notice to the drawer within 30 days of receiving the bank memo. If the drawer doesn't pay within 15 days of receiving the notice, a criminal complaint can be filed in the Magistrate Court within 30 days. In Pune, these cases are heard by the Metropolitan Magistrate. The complaint can be filed where the cheque was presented for payment.",
+    "applicable_act": "Negotiable Instruments Act 1881, Section 138",
+    "penalty": "Imprisonment up to 2 years and/or fine up to twice the cheque amount",
+    "authority": "Metropolitan Magistrate Court Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 38,
+    "category": "RTI",
+    "title": "Right to Information Act - Filing RTI in Pune",
+    "description": "Under the Right to Information Act 2005, any Indian citizen can seek information from public authorities in Pune including PMC, Collector Office, Police, and government offices. The RTI application fee is Rs. 10 (free for BPL applicants). The application can be filed in English, Hindi, or Marathi. The Public Information Officer (PIO) must respond within 30 days. First appeal can be filed with the First Appellate Authority within 30 days of response (or non-response). Second appeal goes to the State Information Commission, Pune. RTI applications can be filed online through the RTI Online Portal.",
+    "applicable_act": "Right to Information Act 2005",
+    "penalty": "PIO penalty: Rs. 250 per day up to Rs. 25,000 for delay or wrongful refusal",
+    "authority": "Public Information Officer, State Information Commission Maharashtra (Pune Bench)",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 39,
+    "category": "Labour Law",
+    "title": "Minimum Wages in Pune",
+    "description": "The Minimum Wages Act 1948 mandates minimum wages for scheduled employments in Pune. Maharashtra government revises minimum wages periodically. As of recent notifications, minimum wages in Pune Zone I range from approximately Rs. 12,000-15,000 per month for unskilled workers and Rs. 13,500-17,000 for semi-skilled workers. IT sector employees are covered under the Shops and Establishments Act. Employers paying below minimum wages face penalties. Complaints can be filed with the Labour Commissioner Pune. The new Code on Wages 2019 consolidates minimum wage laws.",
+    "applicable_act": "Minimum Wages Act 1948, Code on Wages 2019",
+    "penalty": "Fine up to Rs. 50,000 and/or imprisonment up to 3 months",
+    "authority": "Labour Commissioner Pune, Deputy Labour Commissioner",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 40,
+    "category": "Labour Law",
+    "title": "Employee Provident Fund (EPF) Rules",
+    "description": "Establishments in Pune with 20 or more employees must register with EPFO (Employees Provident Fund Organization). Both employer and employee contribute 12% of basic salary. The PF contribution is mandatory for employees earning up to Rs. 15,000 per month. EPFO Pune Regional Office handles all PF-related matters. Employees can check PF balance through UMANG app, EPFO portal, or by sending SMS. PF withdrawal is allowed for specific purposes like home purchase, medical emergency, education, and marriage. Full withdrawal is allowed upon retirement or after 2 months of unemployment.",
+    "applicable_act": "Employees Provident Funds and Miscellaneous Provisions Act 1952",
+    "penalty": "Employer penalty: Imprisonment up to 3 years and fine for non-compliance",
+    "authority": "EPFO Regional Office Pune",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 41,
+    "category": "Labour Law",
+    "title": "Gratuity Laws for Employees",
+    "description": "Under the Payment of Gratuity Act 1972, employees who have completed 5 years of continuous service in any establishment in Pune with 10 or more employees are entitled to gratuity upon resignation, retirement, or termination. Gratuity is calculated as: 15 days salary × number of years of service. Maximum gratuity payable is Rs. 20 lakhs. In case of death or disability, the 5-year condition is relaxed. Employers must pay gratuity within 30 days of it becoming payable. Disputes are resolved by the Controlling Authority (Labour Commissioner).",
+    "applicable_act": "Payment of Gratuity Act 1972",
+    "penalty": "Imprisonment up to 2 years and/or fine up to Rs. 1 lakh for non-payment",
+    "authority": "Labour Commissioner Pune, Controlling Authority",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 42,
+    "category": "Education Law",
+    "title": "Right to Education and School Admission Rules in Pune",
+    "description": "The Right of Children to Free and Compulsory Education Act 2009 (RTE) guarantees free education to all children aged 6-14 years in Pune. Private schools must reserve 25% seats for economically weaker sections (EWS) and disadvantaged groups under RTE. Admission process for RTE seats is conducted online by the Pune Education Department. Schools cannot conduct screening tests or interviews for admission up to Class 1. No child can be denied admission for lack of age proof or transfer certificate. Schools cannot charge capitation fees.",
+    "applicable_act": "Right of Children to Free and Compulsory Education Act 2009 (RTE)",
+    "penalty": "Schools violating RTE: Fine up to Rs. 1 lakh, Rs. 10 per day for continued violation",
+    "authority": "Education Department Pune, DEO (District Education Officer)",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 43,
+    "category": "Education Law",
+    "title": "Anti-Ragging Laws for Colleges in Pune",
+    "description": "Ragging in educational institutions in Pune is a criminal offense under the Maharashtra Prohibition of Ragging Act 1999 and UGC Anti-Ragging Regulations 2009. All colleges and universities in Pune must constitute anti-ragging committees. Every student must submit an anti-ragging affidavit at the time of admission. Victims can report ragging to the anti-ragging helpline 1800-180-5522 or through the antiragging.in portal. Ragging includes physical abuse, verbal abuse, forced acts, sexual harassment, and financial extortion.",
+    "applicable_act": "Maharashtra Prohibition of Ragging Act 1999, UGC Anti-Ragging Regulations 2009",
+    "penalty": "Expulsion from institution, FIR, imprisonment up to 2 years, fine up to Rs. 25,000",
+    "authority": "College Anti-Ragging Committee, University, Police",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 44,
+    "category": "Women Safety",
+    "title": "Sexual Harassment at Workplace Laws (POSH Act)",
+    "description": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act 2013 (POSH Act) mandates that every employer in Pune with 10 or more employees must constitute an Internal Complaints Committee (ICC). The ICC must have a presiding officer who is a senior woman employee, at least 2 employee members, and 1 external member from an NGO. Complaints must be filed within 3 months of the incident. The inquiry must be completed within 90 days. All workplaces must display POSH policy prominently. Both organized and unorganized sector workers are covered.",
+    "applicable_act": "Sexual Harassment of Women at Workplace Act 2013 (POSH Act)",
+    "penalty": "Employer: Rs. 50,000 fine for non-compliance. Repeat offense: higher fine and license cancellation",
+    "authority": "Internal Complaints Committee, Local Complaints Committee, District Officer Pune",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 45,
+    "category": "Women Safety",
+    "title": "Women Safety Helplines and Laws in Pune",
+    "description": "Pune has multiple safety mechanisms for women. Emergency helplines include Women Helpline 181, Police 100, Pune Police Women's Cell. The Criminal Law Amendment Act 2013 (Nirbhaya Act) strengthened laws against sexual assault. Acid attack is punishable with minimum 10 years imprisonment. Stalking is a cognizable offense. Voyeurism carries up to 7 years imprisonment. Pune Police has Bharosa Cell, a dedicated center for women and children victims of violence, located in central Pune. GPS-enabled patrol vehicles and CCTV monitoring enhance safety.",
+    "applicable_act": "IPC (BNS 2023) - Sections on sexual offenses, Criminal Law Amendment Act 2013",
+    "penalty": "Varies by offense: 7 years to life imprisonment for sexual assault",
+    "authority": "Pune Police, Bharosa Cell, Women Helpline 181",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 46,
+    "category": "Land Law",
+    "title": "Land Records and 7/12 Extract in Pune",
+    "description": "The 7/12 extract (Saat Baara Utara) is the most important land document in Maharashtra. It contains details about land ownership, survey number, area, type of land, crop details, and any encumbrances like loans or disputes. The document is available online through the Maharashtra Bhulekh portal (bhulekh.mahabhumi.gov.in). For property verification before purchase, always check the 7/12 extract along with the 8A extract (which shows the owner's name). Mutation (transfer of name) must be done within 3 months of property transfer at the Talathi office.",
+    "applicable_act": "Maharashtra Land Revenue Code 1966",
+    "penalty": "Not applicable - administrative record",
+    "authority": "Talathi, Tahsildar, District Collector Pune",
+    "jurisdiction": "Pune District"
+  },
+  {
+    "id": 47,
+    "category": "Land Law",
+    "title": "Agricultural Land Purchase Rules in Pune",
+    "description": "Under Section 63 of the Maharashtra Tenancy and Agricultural Lands Act 1948, only an agriculturist (person whose primary income is from agriculture) can purchase agricultural land in Maharashtra. Non-agriculturists must obtain permission from the District Collector. IT professionals and businessmen in Pune often face this restriction. To convert agricultural land (NA conversion) for residential or commercial use, permission from the Town Planning Department is required. NA conversion involves payment of premium and development charges. Pune's outskirts like Hinjewadi, Wagholi, and Undri see many such conversions.",
+    "applicable_act": "Maharashtra Tenancy and Agricultural Lands Act 1948, Maharashtra Land Revenue Code 1966",
+    "penalty": "Unauthorized purchase: Transaction can be declared void, land may be forfeited to government",
+    "authority": "District Collector Pune, Tahsildar",
+    "jurisdiction": "Pune District"
+  },
+  {
+    "id": 48,
+    "category": "Municipal Law",
+    "title": "PMC Garbage Segregation and Waste Management Rules",
+    "description": "The Pune Municipal Corporation mandates segregation of waste into wet (green), dry (blue), and hazardous (red) categories at source. Under the Solid Waste Management Rules 2016, every household and commercial establishment must segregate waste. PMC collects waste door-to-door. Bulk generators (producing more than 100 kg waste per day) like hotels, malls, and IT parks must process waste on-site. PMC has introduced fines for non-segregation. Pune's SWaCH cooperative manages door-to-door waste collection. E-waste must be disposed through authorized recyclers.",
+    "applicable_act": "Solid Waste Management Rules 2016, PMC Solid Waste Management Bylaws",
+    "penalty": "Rs. 150-500 per day for households, Rs. 5000-25000 for commercial establishments not segregating",
+    "authority": "PMC Solid Waste Management Department",
+    "jurisdiction": "PMC Limits"
+  },
+  {
+    "id": 49,
+    "category": "Municipal Law",
+    "title": "PMC Water Supply Rules and Complaints",
+    "description": "PMC supplies water from Khadakwasla, Panshet, Varasgaon, and Temghar dams. Water supply is rationed and provided on a scheduled basis in most areas. PMC water connection requires application with property documents and NOC from housing society. Unauthorized water connections or tapping is illegal and punishable. Water tanker businesses must be registered with PMC. Water charges are calculated based on usage through meters. Complaints about water supply can be registered on PMC Sarathi app or by calling PMC helpline 1800-1030-222. Rainwater harvesting is mandatory for plots above 300 sq. meters.",
+    "applicable_act": "Maharashtra Municipal Corporation Act 1949, PMC Water Supply Bylaws",
+    "penalty": "Unauthorized connection: Rs. 5000-25000 fine and disconnection",
+    "authority": "PMC Water Supply Department",
+    "jurisdiction": "PMC Limits"
+  },
+  {
+    "id": 50,
+    "category": "Municipal Law",
+    "title": "Hawking and Street Vendor Laws in Pune",
+    "description": "The Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act 2014 regulates street vending in Pune. The PMC Town Vending Committee issues vending certificates to eligible street vendors. Vendors can only operate in designated vending zones. No vendor can be evicted without following due process. The Act protects vendors who have been vending for more than 50 years. PMC conducts surveys to identify and register street vendors. Illegal encroachment by non-registered vendors can lead to removal by PMC's anti-encroachment squad.",
+    "applicable_act": "Street Vendors Act 2014, PMC Hawking Policy",
+    "penalty": "Seizure of goods, fine for vending in non-designated zones",
+    "authority": "PMC Town Vending Committee, PMC Anti-Encroachment Department",
+    "jurisdiction": "PMC Limits"
+  },
+  {
+    "id": 51,
+    "category": "Health Law",
+    "title": "Clinical Establishment and Hospital Regulation in Pune",
+    "description": "All hospitals, clinics, nursing homes, and diagnostic centers in Pune must be registered under the Maharashtra Clinical Establishments Act or the Bombay Nursing Homes Registration Act 1949. Hospitals must display rate charts for all procedures and treatments. Under the Epidemic Diseases Act 1897, during outbreaks, the District Collector can impose restrictions. Medical negligence cases can be filed in Consumer Forum or through criminal complaint. Pune's Sassoon Hospital is the major government hospital. All hospitals must provide emergency treatment regardless of payment under the Maharashtra Medicare Service Persons and Medicare Service Institutions Act.",
+    "applicable_act": "Clinical Establishments Act 2010, Bombay Nursing Homes Registration Act 1949",
+    "penalty": "Operating without registration: Rs. 50,000-5,00,000 fine",
+    "authority": "FDA Maharashtra, District Health Officer Pune, PMC Health Department",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 52,
+    "category": "Animal Law",
+    "title": "Animal Cruelty and Pet Laws in Pune",
+    "description": "The Prevention of Cruelty to Animals Act 1960 protects animals from abuse and cruelty in Pune. Abandoning pets is a criminal offense under Section 11. Stray dog management is governed by the Animal Birth Control (Dogs) Rules 2001 - killing stray dogs is illegal; only sterilization programs (ABC) are permitted. Pune has active animal welfare organizations. Dog registration with PMC is mandatory. Certain dog breeds may require special permits. Community cats and dogs cannot be relocated from their area. Feeding strays in public areas is legally permitted as per Supreme Court guidelines.",
+    "applicable_act": "Prevention of Cruelty to Animals Act 1960, Animal Birth Control Rules 2001",
+    "penalty": "Animal cruelty: Rs. 10,000-75,000 fine and/or imprisonment up to 5 years (proposed amendment)",
+    "authority": "Animal Welfare Board of India, PMC Veterinary Department, Police",
+    "jurisdiction": "India / Pune"
+  },
+  {
+    "id": 53,
+    "category": "IT and Data Privacy",
+    "title": "Data Protection and Privacy Laws",
+    "description": "The Digital Personal Data Protection Act 2023 (DPDP Act) governs data privacy in India. Companies and IT firms in Pune's Hinjewadi IT Park and other tech hubs must comply with data protection requirements. Organizations collecting personal data must obtain consent, provide privacy notices, and implement security safeguards. Data principals (individuals) have the right to access, correct, and erase their personal data. Data breaches must be reported to the Data Protection Board. Children's data requires parental consent. Non-compliance attracts heavy penalties.",
+    "applicable_act": "Digital Personal Data Protection Act 2023",
+    "penalty": "Up to Rs. 250 crore for data breaches, up to Rs. 200 crore for non-compliance",
+    "authority": "Data Protection Board of India",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 54,
+    "category": "Succession and Inheritance",
+    "title": "Inheritance and Succession Laws",
+    "description": "Hindu Succession Act 1956 (amended 2005) governs inheritance for Hindus, Buddhists, Jains, and Sikhs in Pune. After the 2005 amendment, daughters have equal coparcenary rights in ancestral property. If a person dies without a will (intestate), property is distributed among Class I heirs: spouse, sons, daughters, and mother. If a will exists, it should be registered and probated. Muslims follow the Muslim Personal Law (Shariat) Application Act 1937. Christians and Parsis follow the Indian Succession Act 1925. Pune has a significant Parsi community with distinct succession rules.",
+    "applicable_act": "Hindu Succession Act 1956, Indian Succession Act 1925, Muslim Personal Law Act 1937",
+    "penalty": "Not applicable - civil law",
+    "authority": "Civil Court Pune, Probate Court",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 55,
+    "category": "Succession and Inheritance",
+    "title": "Will Registration and Probate in Pune",
+    "description": "Any person above 18 years of age can make a will in Pune. While registration of a will is not mandatory, it is highly recommended for avoiding disputes. A will can be registered at the Sub-Registrar office with two witnesses. A registered will carries more evidentiary value. A will can be revoked or amended any number of times during the lifetime of the testator. Probate (court certification of will's validity) is mandatory in Pune as it falls under the original jurisdiction of the Bombay High Court. The executor named in the will must apply for probate.",
+    "applicable_act": "Indian Succession Act 1925, Registration Act 1908",
+    "penalty": "Not applicable - civil procedure",
+    "authority": "Sub-Registrar Office Pune, Bombay High Court",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 56,
+    "category": "Senior Citizen Law",
+    "title": "Senior Citizen Rights and Maintenance Laws",
+    "description": "The Maintenance and Welfare of Parents and Senior Citizens Act 2007 protects senior citizens in Pune. Children and legal heirs are legally obligated to provide maintenance to senior citizens and parents. If children refuse, seniors can apply to the Maintenance Tribunal (Sub-Divisional Magistrate) for a maintenance order up to Rs. 10,000 per month. Senior citizens can also revoke property transfers made to children if they are not being maintained. The Act also mandates establishment of old age homes by state government. Pune has a Senior Citizens Cell at the Commissioner's office.",
+    "applicable_act": "Maintenance and Welfare of Parents and Senior Citizens Act 2007",
+    "penalty": "Children not maintaining parents: Imprisonment up to 3 months and/or fine up to Rs. 5,000",
+    "authority": "Sub-Divisional Magistrate Pune, District Collector",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 57,
+    "category": "Motor Vehicle",
+    "title": "Vehicle Registration and Transfer Rules in Pune",
+    "description": "All motor vehicles in Pune must be registered with the Regional Transport Office (RTO) Pune under the Motor Vehicles Act 1988. New vehicle registration is done by the dealer. For used vehicle transfer, both buyer and seller must submit Form 29 and 30 with valid documents. Transfer must be done within 30 days of sale. Address change (within Maharashtra) requires intimation to RTO within 30 days. For vehicles coming from other states, re-registration in Maharashtra is required within 12 months. Pune has two RTOs: Pune (MH-12) and Pimpri-Chinchwad (MH-14).",
+    "applicable_act": "Motor Vehicles Act 1988, Central Motor Vehicles Rules 1989",
+    "penalty": "Driving unregistered vehicle: Rs. 5000 fine and/or imprisonment up to 1 year",
+    "authority": "RTO Pune (MH-12), RTO Pimpri-Chinchwad (MH-14)",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 58,
+    "category": "Motor Vehicle",
+    "title": "Vehicle Insurance Laws",
+    "description": "Under the Motor Vehicles Act 1988, third-party vehicle insurance is mandatory for all vehicles in Pune. Driving without insurance is a criminal offense. Third-party insurance covers damage caused to other persons, vehicles, or property. Comprehensive insurance additionally covers own damage. In case of an accident, file a claim with the insurance company within 24 hours. Motor Accident Claims Tribunal (MACT) in Pune handles accident compensation cases. Hit-and-run victims can claim compensation from the Solatium Fund. Insurance premium is determined by vehicle type, age, and location.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 146",
+    "penalty": "Rs. 2000 fine and/or 3 months imprisonment for driving without insurance",
+    "authority": "RTO Pune, IRDAI, Motor Accident Claims Tribunal Pune",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 59,
+    "category": "Dispute Resolution",
+    "title": "Lok Adalat and Alternative Dispute Resolution in Pune",
+    "description": "Lok Adalats in Pune provide free and speedy justice for pending court cases and pre-litigation matters. Cases related to motor accidents, matrimonial disputes, labour disputes, utility bill disputes, cheque bounce, and bank recovery can be settled in Lok Adalats. The decision of Lok Adalat is final and binding with no appeal. No court fee is charged. National Lok Adalats are held periodically. Pune District Legal Services Authority (DLSA) organizes regular Lok Adalats. Mediation centers attached to courts also help resolve disputes. Arbitration under the Arbitration and Conciliation Act 1996 is available for commercial disputes.",
+    "applicable_act": "Legal Services Authorities Act 1987, Arbitration and Conciliation Act 1996",
+    "penalty": "Not applicable - resolution mechanism",
+    "authority": "Pune District Legal Services Authority, District Court Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 60,
+    "category": "Dispute Resolution",
+    "title": "Legal Aid and Free Legal Services in Pune",
+    "description": "Under the Legal Services Authorities Act 1987, free legal aid is available in Pune for SC/ST, women, children, persons with disabilities, industrial workmen, victims of mass disaster, persons with annual income below Rs. 3 lakhs (in High Court) or Rs. 1 lakh (in other courts), and persons in custody. The Pune District Legal Services Authority (DLSA) provides free lawyers, legal awareness camps, and legal literacy programs. Applications for legal aid can be made at the DLSA office at the District Court complex, Shivajinagar. Law school legal aid clinics also provide assistance.",
+    "applicable_act": "Legal Services Authorities Act 1987, Article 39A of Constitution of India",
+    "penalty": "Not applicable - service provision",
+    "authority": "Pune DLSA, Maharashtra State Legal Services Authority",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 61,
+    "category": "Stamp Duty",
+    "title": "Stamp Duty Rates and Rules in Pune",
+    "description": "Stamp duty on property transactions in Pune is governed by the Maharashtra Stamp Act. For sale deeds: 5% stamp duty plus 1% registration fee (total 6%) in areas within PMC limits. Women buyers get a 1% concession on stamp duty (4% + 1% registration). For gift deeds between blood relatives: Rs. 200 stamp duty. For lease agreements: Stamp duty varies based on lease period and rent. For power of attorney: Rs. 500 for family members, 5% for non-family. Deficiency in stamp duty attracts a penalty of up to 10 times the deficit amount. Stamp duty can be paid online through the GRAS (Government Receipt Accounting System) portal.",
+    "applicable_act": "Maharashtra Stamp Act 1958, Indian Stamp Act 1899",
+    "penalty": "Deficit stamp duty: Penalty up to 10 times the deficient amount",
+    "authority": "Sub-Registrar Office, IGR Maharashtra",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 62,
+    "category": "Electricity Law",
+    "title": "Electricity Connection and Theft Laws in Pune",
+    "description": "Electricity in Pune is supplied by MSEDCL (Maharashtra State Electricity Distribution Co. Ltd) and Tata Power in certain areas. New electricity connections require application with property documents, ID proof, and wiring completion certificate. Electricity theft including meter tampering, direct hooking, and unauthorized load extension is a criminal offense under the Electricity Act 2003. MSEDCL conducts regular raids to detect theft. Consumers can file complaints about billing errors, power cuts, and quality issues with the Maharashtra Electricity Regulatory Commission (MERC). Net metering is available for rooftop solar installations.",
+    "applicable_act": "Electricity Act 2003, MERC Regulations",
+    "penalty": "Electricity theft: Imprisonment up to 5 years and/or fine. Assessment for unauthorized consumption at 3x normal rate",
+    "authority": "MSEDCL, Tata Power, MERC",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 63,
+    "category": "Accident and Insurance",
+    "title": "Motor Accident Claim and Compensation in Pune",
+    "description": "Victims of motor vehicle accidents in Pune can claim compensation from the Motor Accident Claims Tribunal (MACT). Claims can be filed by the victim, family members (in case of death), or legal representatives. No court fee is required for filing MACT claims. Compensation is calculated based on the victim's age, income, nature of injuries, and loss of earning capacity. The Supreme Court's Sarla Verma formula is used for calculating compensation in death cases. The claim can be filed against the driver, vehicle owner, and insurance company. Hit-and-run victims can claim up to Rs. 2 lakhs from the government's Solatium Fund.",
+    "applicable_act": "Motor Vehicles Act 1988, Section 166",
+    "penalty": "Not applicable - compensation mechanism",
+    "authority": "Motor Accident Claims Tribunal Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 64,
+    "category": "Public Safety",
+    "title": "Arms and Weapon License in Pune",
+    "description": "Possession of any firearm in Pune without a valid license under the Arms Act 1959 is a criminal offense. License applications are submitted to the District Magistrate (Collector) through the local police station. A thorough background check and police verification is conducted. The license specifies the type of weapon and ammunition permitted. License renewal is required periodically. Carrying weapons in public places requires the license to be carried at all times. Pune Police conducts regular drives to detect illegal weapons. Air guns above a certain power also require licensing.",
+    "applicable_act": "Arms Act 1959, Arms Rules 2016",
+    "penalty": "Possession without license: Imprisonment up to 7 years and fine",
+    "authority": "District Collector Pune, Pune City Police",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 65,
+    "category": "Public Safety",
+    "title": "CCTV and Surveillance Camera Laws for Businesses",
+    "description": "While there is no specific CCTV law in India, businesses in Pune must follow certain guidelines when installing surveillance cameras. CCTV footage is admissible as electronic evidence under Section 65B of the Indian Evidence Act (now Bharatiya Sakshya Adhiniyam 2023). Cameras should not be installed in private areas like washrooms and changing rooms. A notice informing visitors about CCTV surveillance should be displayed. PMC and Pune Police encourage CCTV installation in commercial areas and housing societies for safety. Under the DPDP Act 2023, CCTV data is considered personal data and must be handled accordingly.",
+    "applicable_act": "Indian Evidence Act 1872 (BSA 2023), IT Act 2000, DPDP Act 2023",
+    "penalty": "Invasion of privacy: Imprisonment up to 3 years under IT Act",
+    "authority": "Pune Police, Data Protection Board",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 66,
+    "category": "Banking and Finance",
+    "title": "Bank Loan and Mortgage Laws",
+    "description": "Banks and financial institutions in Pune must follow RBI guidelines for lending. The SARFAESI Act 2002 allows banks to auction mortgaged properties without court intervention if the loan becomes NPA (Non-Performing Asset). Before auction, the bank must issue a 60-day demand notice. Borrowers can file objections. The DRT (Debt Recovery Tribunal) in Pune handles banking disputes. For loans up to Rs. 20 lakhs, the Banking Ombudsman (RBI) handles complaints. EMI calculation, foreclosure charges, and processing fees are regulated by RBI. Prepayment of floating rate home loans cannot attract any penalty.",
+    "applicable_act": "SARFAESI Act 2002, Recovery of Debts Due to Banks and Financial Institutions Act 1993, RBI Act",
+    "penalty": "Borrower: Asset seizure and auction. Bank: Penalty by RBI for violations",
+    "authority": "RBI, DRT Pune, Banking Ombudsman",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 67,
+    "category": "Intellectual Property",
+    "title": "Trademark and Copyright Registration",
+    "description": "Businesses and creators in Pune can register trademarks and copyrights for legal protection. Trademark registration is done through the IP India portal and protects brand names, logos, and slogans for 10 years (renewable). Copyright registration protects literary, artistic, musical, and software works for the author's lifetime plus 60 years. The Trademark Registry office in Mumbai handles Maharashtra applications. Patent registration for inventions provides 20 years protection. Pune's IT industry frequently deals with software patents and copyright issues. Infringement can lead to civil and criminal remedies.",
+    "applicable_act": "Trade Marks Act 1999, Copyright Act 1957, Patents Act 1970",
+    "penalty": "Trademark infringement: Imprisonment up to 3 years and/or fine Rs. 50,000 to Rs. 2 lakhs",
+    "authority": "Controller General of Patents, Designs and Trade Marks",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 68,
+    "category": "COVID and Epidemic Laws",
+    "title": "Epidemic and Public Health Emergency Laws in Pune",
+    "description": "The Epidemic Diseases Act 1897 and the Disaster Management Act 2005 empower authorities in Pune to impose restrictions during health emergencies. During COVID-19, Pune was one of the most affected cities in Maharashtra. The District Collector and PMC Commissioner can impose lockdowns, curfews, quarantine rules, and mandate vaccinations. Violation of epidemic orders is punishable under Section 188 of IPC. The Maharashtra COVID-19 Regulations 2020 mandated masks, social distancing, and capacity limits. Pune's public health infrastructure includes Sassoon Hospital, Naidu Hospital, and several PMC health centers.",
+    "applicable_act": "Epidemic Diseases Act 1897, Disaster Management Act 2005",
+    "penalty": "Violation of epidemic orders: Imprisonment up to 2 years and/or fine",
+    "authority": "District Collector Pune, PMC Commissioner, State Disaster Management Authority",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 69,
+    "category": "Juvenile Justice",
+    "title": "Juvenile Justice and Child Protection Laws",
+    "description": "The Juvenile Justice (Care and Protection of Children) Act 2015 governs matters related to children in conflict with law and children in need of care in Pune. Children below 18 years who commit offenses are treated under this Act, not regular criminal law. The Juvenile Justice Board (JJB) in Pune handles cases of children in conflict with law. The Child Welfare Committee (CWC) handles cases of children in need of care and protection. POCSO Act 2012 deals with sexual offenses against children with stringent punishments. Childline 1098 is the emergency helpline for children in distress.",
+    "applicable_act": "Juvenile Justice Act 2015, POCSO Act 2012",
+    "penalty": "Adults committing offenses against children: Enhanced penalties under POCSO. Minimum 5 years to life imprisonment",
+    "authority": "Juvenile Justice Board Pune, Child Welfare Committee, Childline 1098",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 70,
+    "category": "Disability Rights",
+    "title": "Rights of Persons with Disabilities",
+    "description": "The Rights of Persons with Disabilities Act 2016 (RPwD Act) recognizes 21 types of disabilities and mandates 5% reservation in government jobs and 5% seats in higher education institutions. In Pune, all public buildings, transport, and services must be accessible to persons with disabilities. PMC must ensure barrier-free access in all public infrastructure. The Disability Certificate can be obtained from government hospitals like Sassoon Hospital. Monthly pension under the Sanjay Gandhi Niradhar Anudan Yojana is available. The District Disability Rehabilitation Centre in Pune provides various services including assistive devices.",
+    "applicable_act": "Rights of Persons with Disabilities Act 2016",
+    "penalty": "Discrimination against disabled persons: Fine Rs. 10,000 to Rs. 5 lakhs",
+    "authority": "Commissioner for Persons with Disabilities, District Disability Rehabilitation Centre Pune",
+    "jurisdiction": "India / Pune"
+  },
+  {
+    "id": 71,
+    "category": "SC/ST Protection",
+    "title": "SC/ST Atrocity Prevention Laws",
+    "description": "The Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act 1989 provides protection against caste-based discrimination and atrocities in Pune. Offenses include social boycott, denial of access to public places, forced labor, land grabbing, and verbal abuse using caste names. Cases are tried in Special Courts. Anticipatory bail is generally not available. Victims are entitled to compensation from the government. Investigation must be done by a DSP-rank officer. FIR must be registered immediately. Pune has a designated Special Court for atrocity cases.",
+    "applicable_act": "SC/ST (Prevention of Atrocities) Act 1989 (Amended 2015)",
+    "penalty": "Minimum 6 months to 5 years imprisonment, compensation to victim",
+    "authority": "Special Court Pune, DSP-rank investigating officer",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 72,
+    "category": "Defamation",
+    "title": "Defamation Laws - Civil and Criminal",
+    "description": "Defamation in India can be pursued both as a civil wrong (tort) and criminal offense. Criminal defamation under Sections 499-500 of IPC (now BNS equivalent) is punishable with imprisonment up to 2 years and/or fine. Civil defamation allows claiming monetary damages. Truth is a valid defense if the statement was made in public interest. Social media posts, WhatsApp messages, and online reviews can constitute defamation. In Pune, defamation cases are filed in the Metropolitan Magistrate Court (criminal) or Civil Court (damages). Public figures have lower protection against defamation regarding their public duties.",
+    "applicable_act": "IPC Sections 499-500 (BNS 2023 equivalent), CPC for civil suits",
+    "penalty": "Criminal: Up to 2 years imprisonment and/or fine. Civil: Monetary damages as determined by court",
+    "authority": "Metropolitan Magistrate Court Pune, Civil Court Pune",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 73,
+    "category": "Pollution Control",
+    "title": "Vehicle Pollution and PUC Certificate Rules",
+    "description": "All motor vehicles in Pune must carry a valid Pollution Under Control (PUC) certificate under the Motor Vehicles Act. PUC is required for vehicles older than 1 year. The certificate is valid for 6 months. PUC testing centers are authorized by the RTO and are available at petrol pumps and garages across Pune. Vehicles failing PUC test cannot be used until repaired. BS-IV and older diesel vehicles over 10 years and petrol vehicles over 15 years are subject to scrapping under the Vehicle Scrappage Policy. Pune has periodic smog and air quality concerns, especially in Hadapsar and Katraj areas.",
+    "applicable_act": "Motor Vehicles Act 1988, Central Motor Vehicles Rules, Air (Prevention and Control of Pollution) Act 1981",
+    "penalty": "Rs. 10,000 fine for driving without valid PUC certificate",
+    "authority": "RTO Pune, MPCB",
+    "jurisdiction": "Pune"
+  },
+  {
+    "id": 74,
+    "category": "Cyber Crime",
+    "title": "UPI and Online Payment Fraud Laws",
+    "description": "With the rise of digital payments in Pune, UPI fraud, phishing, and online payment scams have increased. Under the IT Act 2000 and RBI guidelines, victims of online fraud must report immediately. Call the national cyber crime helpline 1930 within the first golden hour to freeze fraudulent accounts. File an online complaint at cybercrime.gov.in. Report to the bank within 3 working days to limit liability. RBI circular mandates that if fraud is reported within 3 days, customer liability is zero for unauthorized transactions. For amounts above Rs. 1 lakh, file an FIR at the local police station or Pune Cyber Crime Cell.",
+    "applicable_act": "IT Act 2000, RBI Circular on Unauthorized Electronic Banking Transactions",
+    "penalty": "Fraudster: Imprisonment up to 3-7 years and fine. Bank liable for delayed action on complaint",
+    "authority": "Pune Cyber Crime Cell, RBI, Banking Ombudsman, National Cyber Crime Helpline 1930",
+    "jurisdiction": "India"
+  },
+  {
+    "id": 75,
+    "category": "Immigration",
+    "title": "Passport and Immigration Rules",
+    "description": "Passport services in Pune are provided through the Passport Seva Kendra (PSK) located at Mundhwa. Applications are submitted online through the Passport Seva portal. Documents required include proof of identity, address, and date of birth. Police verification is mandatory. Normal processing takes 30 days; tatkal takes 1-3 days. Passport Act 1967 governs issuance and impounding of passports. Surrendering a foreign passport upon acquiring Indian citizenship and vice versa is mandatory. The Regional Passport Office Mumbai has jurisdiction over Pune. Immigration rules for foreigners in Pune require registration with FRRO for stays exceeding 180 days.",
+    "applicable_act": "Passports Act 1967, Foreigners Act 1946, Registration of Foreigners Act 1939",
+    "penalty": "Passport fraud: Imprisonment up to 2 years and/or fine up to Rs. 5000",
+    "authority": "Passport Seva Kendra Pune, Regional Passport Office Mumbai, FRRO Pune",
+    "jurisdiction": "Pune"
+  }
+]
